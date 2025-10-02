@@ -1,0 +1,6 @@
+public class Main {
+    static void main(String[] args) {
+        Board board = new Board();
+        board.printBoard();
+    }
+}
